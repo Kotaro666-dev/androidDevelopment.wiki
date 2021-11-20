@@ -73,8 +73,6 @@ android:background="@drawable/outlined_button"
 
 include タグでは、定義したアトリビュートをオーバーライドできない。
 
-> 21
-
-Include cannot be used to "overrride" children properties. It doesn't know which type of layout you will include, it will only inflate it and add it to the current layout.
+> Include cannot be used to "overrride" children properties. It doesn't know which type of layout you will include, it will only inflate it and add it to the current layout.
 
 参考資料：https://stackoverflow.com/questions/9127013/include-a-textview-and-override-the-text
